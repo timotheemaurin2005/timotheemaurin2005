@@ -33,6 +33,13 @@ Analyst at BlackRock on Aladdin Wealth, based in London. BSc Data Science gradua
 **Government Statistical Service (Fast Stream), Department for Transport** — Data Analyst Intern *(Jun – Sep 2025)*
 - Validated the DfT's official Bus Statistics and led the Annual Bus Operator Survey across 450 operators.
 
+**Jane Street** — Insight Trading & Research Spring Week
+
+**IMC Trading** — Launchpad Programme
+
+**Bloomberg** — Spring Insight Programme
+- Converted into a Quantitative Analyst Internship offer.
+
 ## Projects
 
 <table>
@@ -106,8 +113,6 @@ Automated pipeline that uses AI agents for scriptwriting, visual generation and 
 - **Chess** — FIDE rated 1903. Head Coach, Wallace Chess, London *(Oct 2023 – Jan 2026)*
 - **Bloomberg BPuzzled (UCL, 2026)** — 2nd place, multi-stage quantitative puzzle competition
 - **G-Research GRiddles (2026)** — solved Rounds 1–4
-- **Bloomberg** — converted Spring Insight into a Quantitative Analyst Internship offer
-- **Jane Street** Insight Trading & Research Spring Week · **IMC Trading** Launchpad Programme
 - **Citadel** Sector Data Analyst — advanced to the final round
 
 ## Skills
