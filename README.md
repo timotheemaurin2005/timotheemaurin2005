@@ -66,6 +66,17 @@ Multi-asset trading system built on a transformer-based K-line foundation model,
 </td>
 </tr>
 <tr>
+<td colspan="2" valign="top">
+
+### [Chess Odds](https://github.com/timotheemaurin2005/chess-odds) · [Live App](https://timotheemaurin2005-chess-odds-app-ilyyic.streamlit.app/)
+
+**Python · Streamlit · Factor Modelling · Conformal Prediction · Chrome Extension**
+
+Win, draw and loss chances for a chess.com game before the first move, plus the rating points at stake. I built a 13-factor model of streaks, form, style and openings, the way a multi-asset model splits returns, then fixed the model and pass mark before testing it once on 4,738 games from new players. It did not reliably beat ratings alone, so the app and browser extension use ratings only.
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [S&P 500 Multi-Factor Equity Model](https://github.com/timotheemaurin2005/sp500-factor-model) · [Live App](https://sp500-factor-model-tm.streamlit.app)
