@@ -65,8 +65,10 @@ Answers questions about Federal Reserve meetings with cited sources, and flags p
 **BlackRock** — Analyst, Aladdin Wealth *(London · Jul 2026 – Present)*
 
 **TempThreads** — Founder & Product Engineer *(Oct 2025 – Jun 2026)*
-- Secured a £15,000 first commercial contract with an enterprise client within 5 months of launch.
-- A/B tested with 150+ users across 2,000+ experiments, improving comfort thresholds (12% accuracy gain) and layering algorithms (18% satisfaction increase).
+- Grew a quantitative weather-predicting API and UI from idea to **£60k annual revenue**, including a £15k enterprise contract within 3 months of launch. Pitched to VCs and exited via a secondary sale of my founder stake for £60,000.
+- Built the app end to end in Flutter and Firebase (Auth, Firestore, Cloud Functions). It calls the Claude API and Gemini (Vertex AI) through a secured Cloud Function proxy for personalised outfit recommendations, and Nano Banana for outfit images, with a Bayesian calibration engine that learns from user feedback.
+- Ran development as an agentic workflow: wrote Claude Code Skills (design system, data model, recommender logic with test personas) as the canonical spec for sequenced build prompts, backed by tested Firestore security rules.
+- Ran A/B tests with 150+ users across 2,000+ experiments, improving comfort thresholds (12% accuracy gain), layering algorithms (18% satisfaction increase) and the UI, with statistical validation.
 
 **Government Statistical Service (Fast Stream), Department for Transport** — Data Analyst Intern *(Jun – Sep 2025)*
 - Validated the DfT's official Bus Statistics and led the Annual Bus Operator Survey across 450 operators.
