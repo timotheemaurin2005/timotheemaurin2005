@@ -68,6 +68,17 @@ Multi-asset trading system built on a transformer-based K-line foundation model,
 <tr>
 <td colspan="2" valign="top">
 
+### [Enhanced Skill Router for Claude Code](https://github.com/timotheemaurin2005/enhanced-skill-router)
+
+**Python · Bash · Claude Code Plugins · Hooks · LLM Evals · GitHub Actions**
+
+Claude Code picks skills by reading their names and descriptions, and often loads none. This open-source plugin adds a routing map at session start, a menu of 38 add-ons and a check of whether a setup fits how someone works. In a 152-session benchmark with a pass rule fixed in advance, a suitable skill loaded in **55% of tasks, against 26% by default** (+29 points, 95% interval +10 to +48). A three-sentence reminder did about as well (58%), so the map's main benefit is control over *which* skill loads: its first choice was used in 9 of 9 eval runs, against 4 of 9 without it. Raw results are public.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 ### [Chess Odds](https://github.com/timotheemaurin2005/chess-odds) · [Live App](https://timotheemaurin2005-chess-odds-app-ilyyic.streamlit.app/)
 
 **Python · Streamlit · Factor Modelling · Conformal Prediction · Chrome Extension**
